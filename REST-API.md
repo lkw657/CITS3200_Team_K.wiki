@@ -33,3 +33,16 @@ Requires:
 
 #### GET /
 Get's homepage
+
+### Account Related
+#### POST /register
+requires:
+- fname (first name)
+- lname (last name)
+- number (student/staff number)
+- password
+
+#### POST /authenticate
+requires:
+- number
+- password
